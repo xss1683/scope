@@ -1,0 +1,61 @@
+# STM32 / Keil MDK
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.crf
+*.d
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.dep
+*.lnp
+*.iex
+*.lst
+*.dbg*
+
+# Build output
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.scvd
+MDK-ARM/*.crf
+MDK-ARM/*.d
+MDK-ARM/*.o
+MDK-ARM/*.elf
+MDK-ARM/*.hex
+MDK-ARM/*.bin
+MDK-ARM/*.map
+MDK-ARM/*.htm
+MDK-ARM/*.dep
+MDK-ARM/*.lnp
+MDK-ARM/*.iex
+MDK-ARM/*.lst
+MDK-ARM/*.dbg*
+
+# Keil listing
+*.lst
+*.m51
+*.bak
+
+# OpenOCD
+openocd.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python (host tools)
+__pycache__/
+*.pyc
